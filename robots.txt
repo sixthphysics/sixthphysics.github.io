@@ -1,0 +1,14 @@
+User-Agent: *
+Allow: /
+Disallow: /api/admin/
+Disallow: /api/review/
+Disallow: /api/settings/
+Disallow: /api/generate-question/
+Disallow: /api/generate-explanation/
+Disallow: /api/predict-proxy/
+Disallow: /review/
+Disallow: /demo/
+Disallow: /settings/
+
+Host: https://sixthphysics.co.uk
+Sitemap: https://sixthphysics.co.uk/sitemap.xml
